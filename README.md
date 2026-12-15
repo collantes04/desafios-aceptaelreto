@@ -23,13 +23,13 @@ El lenguaje de programación empleado para la resolución de desafíos es Java. 
 ## Estructura de carpetas
 La estructura de carpetas sigue el criterio de ordenar los problemas por categoría, siendo cada categoría un tipo de técnica de algoritmia.
 
-​```
+- Ejemplo:
+
+<pre>
 ├── backtracking/
 │   ├── 101.java
 │   └── 205.java
 ├── divide-y-venceras/
 │   └── 310.java
-├── programacion-dinamica/
-│   └── 412.java
 └── README.md
-​```
+</pre>
