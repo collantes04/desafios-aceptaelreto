@@ -1,18 +1,35 @@
-## Getting Started
+# Resoluciones de problemas Acepta el reto
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+> Repositorio con las resoluciones de problemas aleatorios de la web aceptaelreto.com por parte de José María de Gomar Aparicio y José Antonio Sánchez Collantes.
 
-## Folder Structure
+## Índice
+- [Formato](#formato-de-clases)
+- [Autores](#autores-del-repositorio)
+- [Lenguaje](#lenguaje-empleado)
 
-The workspace contains two folders by default, where:
+## Autores del repositorio:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- José Antonio Sánchez Collantes
+- José María De Gomar Aparicio
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Lenguaje empleado
+El lenguaje de programación empleado para la resolución de desafíos es Java. El JDK que usa aceptaelreto.com es __JDK 7__.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Formato de clases
 
-## Dependency Management
+- Nombre de la clase: Será el ID correspondiente al problema.
+- Javadoc: Contiene el título del problema y el autor.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Estructura de carpetas
+La estructura de carpetas sigue el criterio de ordenar los problemas por categoría, siendo cada categoría un tipo de técnica de algoritmia.
+
+​```
+├── backtracking/
+│   ├── 101.java
+│   └── 205.java
+├── divide-y-venceras/
+│   └── 310.java
+├── programacion-dinamica/
+│   └── 412.java
+└── README.md
+​```
