@@ -2,6 +2,13 @@ package greedy;
 
 import java.util.Scanner;
 
+/**
+ * @author Jose Antonio Sanchez
+ * @author Jose Maria De Gomar Aparicio
+ * @idProblema Id744
+ * @nombreProblema Felicidades en el grupo
+ */
+
 public class Id744 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
